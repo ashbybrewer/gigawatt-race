@@ -2,6 +2,8 @@
 
 **An open, county-level atlas of the American AI datacenter buildout, scrubbable 2020 → 2028.**
 
+**[▶ Open the live atlas](https://ashbybrewer.github.io/gigawatt-race/gigawatt-race/)**
+
 Every major campus — Colossus in Memphis, Stargate in Abilene, Meta Hyperion in Richland Parish, Amazon's Project Rainier in New Carlisle, Microsoft's Fairwater fleet, and a dozen more — mapped with capacity (MW), power source, water strategy, county, tax abatement, and construction timeline. Drag the **Load Meter** and watch the national AI load climb from ~0.3 GW in 2020 to a modeled ~21 GW by the end of 2028.
 
 Commercial trackers of this buildout live behind paywalls (SemiAnalysis) or inside research shops (Epoch AI). This is the open, sourced, beautiful instrument.
@@ -22,17 +24,13 @@ See [METHODOLOGY.md](METHODOLOGY.md) for the full estimation rules and [data/SOU
 No build step, no framework, no API key, **no tile server** — the basemap (US Census state boundaries via us-atlas, pre-projected through Albers) is embedded, so the full atlas renders offline and from `file://`.
 
 ```bash
-git clone https://github.com/YOURUSER/gigawatt-race.git
-cd gigawatt-race
+git clone https://github.com/ashbybrewer/gigawatt-race.git
+cd gigawatt-race/gigawatt-race
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
 Or just open `index.html` directly — everything, including the map, is local.
-
-### Deploy on GitHub Pages
-
-Settings → Pages → Deploy from branch → `main` / root. Done. The whole atlas is a single `index.html` plus `data/facilities.js`.
 
 ## Editing the data
 
